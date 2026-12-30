@@ -2,7 +2,7 @@
 
 Computer Engineering Undergraduate (2024 Cohort) · Telkom University, Bandung, Indonesia
 
-Focused on the intersection of **embedded hardware**, **machine learning / quantitative modeling**, and **backend infrastructure** — from register-level STM32 firmware and Verilog RTL design to anomaly detection pipelines and containerized web systems.
+Focused on the intersection of **embedded hardware**, **machine learning / quantitative modeling**, and **backend infrastructure** from register-level STM32 firmware and Verilog RTL design to anomaly detection pipelines and containerized web systems.
 
 - Currently working on: **Pump Sensor Anomaly Detection** comparing Isolation Forest and XGBoost on time-series industrial telemetry (220k+ rows)
 - Previously built: Register-level STM32 firmware, Verilog I2C Master RTL (FPGA & LibreLane ASIC), fullstack cloud-native chat backend, and quantitative football match-prediction pipelines
